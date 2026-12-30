@@ -1,0 +1,1566 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="sv_SE">
+<context>
+    <name>ComponentPickerPage</name>
+    <message>
+        <source>Select component</source>
+        <translation>Välj komponent</translation>
+    </message>
+    <message>
+        <source>Eraser (empty cell)</source>
+        <translation>Suddgummi (tom cell)</translation>
+    </message>
+</context>
+<context>
+    <name>Components</name>
+    <message>
+        <source>Uranium Fuel Rod</source>
+        <translation>Uranbränslekärna</translation>
+    </message>
+    <message>
+        <source>Dual Uranium Fuel Rod</source>
+        <translation>Dubbel uranbränslekärna</translation>
+    </message>
+    <message>
+        <source>Quad Uranium Fuel Rod</source>
+        <translation>Fyrfaldig uranbränslekärna</translation>
+    </message>
+    <message>
+        <source>MOX Fuel Rod</source>
+        <translation>MOX-bränslekärna</translation>
+    </message>
+    <message>
+        <source>Dual MOX Fuel Rod</source>
+        <translation>Dubbel MOX-bränslekärna</translation>
+    </message>
+    <message>
+        <source>Quad MOX Fuel Rod</source>
+        <translation>Fyrfaldig MOX-bränslekärna</translation>
+    </message>
+    <message>
+        <source>Neutron Reflector</source>
+        <translation>Neutronreflektor</translation>
+    </message>
+    <message>
+        <source>Thick Neutron Reflector</source>
+        <translation>Tjock neutronreflektor</translation>
+    </message>
+    <message>
+        <source>Iridium Neutron Reflector</source>
+        <translation>Neutronreflektor i iridium</translation>
+    </message>
+    <message>
+        <source>Heat Vent</source>
+        <translation>Värmeventil</translation>
+    </message>
+    <message>
+        <source>Advanced Heat Vent</source>
+        <translation>Avancerad värmeventil</translation>
+    </message>
+    <message>
+        <source>Reactor Heat Vent</source>
+        <translation>Reaktorvärmeventil</translation>
+    </message>
+    <message>
+        <source>Component Heat Vent</source>
+        <translation>Komponentvärmeventil</translation>
+    </message>
+    <message>
+        <source>Overclocked Heat Vent</source>
+        <translation>Överklockad värmeventil</translation>
+    </message>
+    <message>
+        <source>10k Coolant Cell</source>
+        <translation>10k kylcell</translation>
+    </message>
+    <message>
+        <source>30k Coolant Cell</source>
+        <translation>30k kylcell</translation>
+    </message>
+    <message>
+        <source>60k Coolant Cell</source>
+        <translation>60k kylcell</translation>
+    </message>
+    <message>
+        <source>Heat Exchanger</source>
+        <translation>Värmeväxlare</translation>
+    </message>
+    <message>
+        <source>Advanced Heat Exchanger</source>
+        <translation>Avancerad värmeväxlare</translation>
+    </message>
+    <message>
+        <source>Reactor Heat Exchanger</source>
+        <translation>Reaktorvärmeväxlare</translation>
+    </message>
+    <message>
+        <source>Component Heat Exchanger</source>
+        <translation>Komponentvärmeväxlare</translation>
+    </message>
+    <message>
+        <source>Reactor Plating</source>
+        <translation>Reaktorplatta</translation>
+    </message>
+    <message>
+        <source>Heat-Capacity Reactor Plating</source>
+        <translation>Reaktorplatta med värmekapacitet</translation>
+    </message>
+    <message>
+        <source>Containment Reactor Plating</source>
+        <translation>Reaktorplatta med inneslutning</translation>
+    </message>
+    <message>
+        <source>RSH-Condensator</source>
+        <translation>RSH-kondensator</translation>
+    </message>
+    <message>
+        <source>LZH-Condensator</source>
+        <translation>LZH-kondensator</translation>
+    </message>
+    <message>
+        <source>Depleted Isotope Cell</source>
+        <translation>Cell med utarmad isotop</translation>
+    </message>
+    <message>
+        <source>Lithium Cell</source>
+        <translation>Litiumcell</translation>
+    </message>
+    <message>
+        <source>Heating Cell</source>
+        <translation>Värmecell</translation>
+    </message>
+    <message>
+        <source>Electric Heat Vent</source>
+        <translation>Elektrisk värmeventil</translation>
+    </message>
+    <message>
+        <source>Electric Reactor Heat Vent</source>
+        <translation>Elektrisk reaktorvärmeventil</translation>
+    </message>
+    <message>
+        <source>Electric Overclocked Heat Vent</source>
+        <translation>Elektrisk överklockad värmeventil</translation>
+    </message>
+    <message>
+        <source>Electric Advanced Heat Vent</source>
+        <translation>Elektrisk avancerad värmeventil</translation>
+    </message>
+    <message>
+        <source>Steam Heat Vent</source>
+        <translation>Ångvärmeventil</translation>
+    </message>
+    <message>
+        <source>Steam Reactor Heat Vent</source>
+        <translation>Ångreaktorvärmeventil</translation>
+    </message>
+    <message>
+        <source>Steam Overclocked Heat Vent</source>
+        <translation>Ångöverklockad värmeventil</translation>
+    </message>
+    <message>
+        <source>Steam Advanced Heat Vent</source>
+        <translation>Ångavancerad värmeventil</translation>
+    </message>
+    <message>
+        <source>Heat Balancer</source>
+        <translation>Värmebalanserare</translation>
+    </message>
+    <message>
+        <source>Reactor Heat Balancer</source>
+        <translation>Reaktorvärmebalanserare</translation>
+    </message>
+    <message>
+        <source>Component Heat Balancer</source>
+        <translation>Komponentvärmebalanserare</translation>
+    </message>
+    <message>
+        <source>Advanced Heat Balancer</source>
+        <translation>Avancerad värmebalanserare</translation>
+    </message>
+    <message>
+        <source>Heat Pump</source>
+        <translation>Värmepump</translation>
+    </message>
+    <message>
+        <source>Redstone Enriched Uranium Cell</source>
+        <translation>Urancell berikad med redstone</translation>
+    </message>
+    <message>
+        <source>Redstone Enriched Uranium Dual Cell</source>
+        <translation>Dubbel urancell berikad med redstone</translation>
+    </message>
+    <message>
+        <source>Redstone Enriched Uranium Quad Cell</source>
+        <translation>Fyrfaldig urancell berikad med redstone</translation>
+    </message>
+    <message>
+        <source>Blaze Enriched Uranium Cell</source>
+        <translation>Urancell berikad med blaze</translation>
+    </message>
+    <message>
+        <source>Blaze Enriched Uranium Dual Cell</source>
+        <translation>Dubbel urancell berikad med blaze</translation>
+    </message>
+    <message>
+        <source>Blaze Enriched Uranium Quad Cell</source>
+        <translation>Fyrfaldig urancell berikad med blaze</translation>
+    </message>
+    <message>
+        <source>Ender Pearl Enriched Uranium Cell</source>
+        <translation>Urancell berikad med Enderpärla</translation>
+    </message>
+    <message>
+        <source>Ender Pearl Enriched Uranium Dual Cell</source>
+        <translation>Dubbel urancell berikad med Enderpärla</translation>
+    </message>
+    <message>
+        <source>Ender Pearl Enriched Uranium Quad Cell</source>
+        <translation>Fyrfaldig urancell berikad med Enderpärla</translation>
+    </message>
+    <message>
+        <source>Nether Star Enriched Uranium Cell</source>
+        <translation>Urancell berikad med Netherstjärna</translation>
+    </message>
+    <message>
+        <source>Nether Star Enriched Uranium Dual Cell</source>
+        <translation>Dubbel urancell berikad med Netherstjärna</translation>
+    </message>
+    <message>
+        <source>Nether Star Enriched Uranium Quad Cell</source>
+        <translation>Fyrfaldig urancell berikad med Netherstjärna</translation>
+    </message>
+    <message>
+        <source>Charcoal Enriched Uranium Cell</source>
+        <translation>Urancell berikad med träkol</translation>
+    </message>
+    <message>
+        <source>Charcoal Enriched Uranium Dual Cell</source>
+        <translation>Dubbel urancell berikad med träkol</translation>
+    </message>
+    <message>
+        <source>Charcoal Enriched Uranium Quad Cell</source>
+        <translation>Fyrfaldig urancell berikad med träkol</translation>
+    </message>
+    <message>
+        <source>Depleted Uranium Fuel Rod</source>
+        <translation>Utarmad uranbränslekärna</translation>
+    </message>
+    <message>
+        <source>Depleted Redstone Enriched Rod</source>
+        <translation>Utarmad redstoneberikad stav</translation>
+    </message>
+    <message>
+        <source>Depleted Blaze Enriched Rod</source>
+        <translation>Utarmad blazeberikad stav</translation>
+    </message>
+    <message>
+        <source>Depleted Ender Pearl Enriched Rod</source>
+        <translation>Utarmad Enderpärlberikad stav</translation>
+    </message>
+    <message>
+        <source>Depleted Nether Star Enriched Rod</source>
+        <translation>Utarmad Netherstjärnsberikad stav</translation>
+    </message>
+    <message>
+        <source>Depleted Charcoal Enriched Rod</source>
+        <translation>Utarmad träkolsberikad stav</translation>
+    </message>
+    <message>
+        <source>Thorium Fuel Rod (GT)</source>
+        <translation>Toriumbränslekärna (GT)</translation>
+    </message>
+    <message>
+        <source>Dual Thorium Fuel Rod (GT)</source>
+        <translation>Dubbel toriumbränslekärna (GT)</translation>
+    </message>
+    <message>
+        <source>Quad Thorium Fuel Rod (GT)</source>
+        <translation>Fyrfaldig toriumbränslekärna (GT)</translation>
+    </message>
+    <message>
+        <source>Naquadah Fuel Rod (GT)</source>
+        <translation>Naquadahbränslekärna (GT)</translation>
+    </message>
+    <message>
+        <source>Dual Naquadah Fuel Rod (GT)</source>
+        <translation>Dubbel naquadahbränslekärna (GT)</translation>
+    </message>
+    <message>
+        <source>Quad Naquadah Fuel Rod (GT)</source>
+        <translation>Fyrfaldig naquadahbränslekärna (GT)</translation>
+    </message>
+    <message>
+        <source>Coaxium Fuel Rod</source>
+        <translation>Coaxiumbränslekärna</translation>
+    </message>
+    <message>
+        <source>Dual Coaxium Fuel Rod</source>
+        <translation>Dubbel coaxiumbränslekärna</translation>
+    </message>
+    <message>
+        <source>Quad Coaxium Fuel Rod</source>
+        <translation>Fyrfaldig coaxiumbränslekärna</translation>
+    </message>
+    <message>
+        <source>Caesium Fuel Rod</source>
+        <translation>Cesiumbränslekärna</translation>
+    </message>
+    <message>
+        <source>Dual Caesium Fuel Rod</source>
+        <translation>Dubbel cesiumbränslekärna</translation>
+    </message>
+    <message>
+        <source>Quad Caesium Fuel Rod</source>
+        <translation>Fyrfaldig cesiumbränslekärna</translation>
+    </message>
+    <message>
+        <source>Naquadah Fuel Rod (GTNH)</source>
+        <translation>Naquadahbränslekärna (GTNH)</translation>
+    </message>
+    <message>
+        <source>Dual Naquadah Fuel Rod (GTNH)</source>
+        <translation>Dubbel naquadahbränslekärna (GTNH)</translation>
+    </message>
+    <message>
+        <source>Quad Naquadah Fuel Rod (GTNH)</source>
+        <translation>Fyrfaldig naquadahbränslekärna (GTNH)</translation>
+    </message>
+    <message>
+        <source>Naquadria Fuel Rod (GTNH)</source>
+        <translation>Naquadriabränslekärna (GTNH)</translation>
+    </message>
+    <message>
+        <source>Dual Naquadria Fuel Rod (GTNH)</source>
+        <translation>Dubbel naquadriabränslekärna (GTNH)</translation>
+    </message>
+    <message>
+        <source>Quad Naquadria Fuel Rod (GTNH)</source>
+        <translation>Fyrfaldig naquadriabränslekärna (GTNH)</translation>
+    </message>
+    <message>
+        <source>Tiberium Fuel Rod (GTNH)</source>
+        <translation>Tiberiumbränslekärna (GTNH)</translation>
+    </message>
+    <message>
+        <source>Dual Tiberium Fuel Rod (GTNH)</source>
+        <translation>Dubbel tiberiumbränslekärna (GTNH)</translation>
+    </message>
+    <message>
+        <source>Quad Tiberium Fuel Rod (GTNH)</source>
+        <translation>Fyrfaldig tiberiumbränslekärna (GTNH)</translation>
+    </message>
+    <message>
+        <source>The Core (GTNH)</source>
+        <translation>Kärnan (GTNH)</translation>
+    </message>
+    <message>
+        <source>Plutonium Cell (V3 planner)</source>
+        <translation>Plutoniumcell (V3-planerare)</translation>
+    </message>
+    <message>
+        <source>Dual Plutonium Cell (V3 planner)</source>
+        <translation>Dubbel plutoniumcell (V3-planerare)</translation>
+    </message>
+    <message>
+        <source>Quad Plutonium Cell (V3 planner)</source>
+        <translation>Fyrfaldig plutoniumcell (V3-planerare)</translation>
+    </message>
+    <message>
+        <source>Helium Coolant Cell 60k</source>
+        <translation>Heliumkylcell 60k</translation>
+    </message>
+    <message>
+        <source>Helium Coolant Cell 180k</source>
+        <translation>Heliumkylcell 180k</translation>
+    </message>
+    <message>
+        <source>Helium Coolant Cell 360k</source>
+        <translation>Heliumkylcell 360k</translation>
+    </message>
+    <message>
+        <source>NaK Coolant Cell 60k</source>
+        <translation>NaK-kylcell 60k</translation>
+    </message>
+    <message>
+        <source>NaK Coolant Cell 180k</source>
+        <translation>NaK-kylcell 180k</translation>
+    </message>
+    <message>
+        <source>NaK Coolant Cell 360k</source>
+        <translation>NaK-kylcell 360k</translation>
+    </message>
+    <message>
+        <source>Space Coolant Cell 180k</source>
+        <translation>Rymdkylcell 180k</translation>
+    </message>
+    <message>
+        <source>Space Coolant Cell 360k</source>
+        <translation>Rymdkylcell 360k</translation>
+    </message>
+    <message>
+        <source>Space Coolant Cell 540k</source>
+        <translation>Rymdkylcell 540k</translation>
+    </message>
+    <message>
+        <source>Space Coolant Cell 1080k</source>
+        <translation>Rymdkylcell 1080k</translation>
+    </message>
+</context>
+<context>
+    <name>Core</name>
+    <message>
+        <source>Validation: layout melts down under long simulation.</source>
+        <translation>Validering: layouten smälter vid lång simulering.</translation>
+    </message>
+    <message>
+        <source>Validation: a component breaks during long simulation.</source>
+        <translation>Validering: en komponent går sönder vid lång simulering.</translation>
+    </message>
+    <message>
+        <source>Validation: a component gets too close to overflowing.</source>
+        <translation>Validering: en komponent närmar sig överfyllning.</translation>
+    </message>
+    <message>
+        <source>Validation: hull heat exceeds the limit.</source>
+        <translation>Validering: skrovvärmen överskrider gränsen.</translation>
+    </message>
+    <message>
+        <source>Validation: breeder rods and breeding cells must all touch each other.</source>
+        <translation>Validering: alla avelsstavar och avelsceller måste beröra varandra.</translation>
+    </message>
+    <message>
+        <source>Validation: breeder needs at least one heating cell stack.</source>
+        <translation>Validering: aveln behöver minst en stapel värmeceller.</translation>
+    </message>
+    <message>
+        <source>Validation: breeder must have more productive breeding cells than fuel rods.</source>
+        <translation>Validering: aveln måste ha fler produktiva avelsceller än bränslestavar.</translation>
+    </message>
+    <message>
+        <source>Validation: breeder did not hold the target temperature safely.</source>
+        <translation>Validering: aveln höll inte måltemperaturen säkert.</translation>
+    </message>
+    <message>
+        <source>Validation: layout is not thermally stable over a long run.</source>
+        <translation>Validering: layouten är inte termiskt stabil över en lång körning.</translation>
+    </message>
+    <message>
+        <source>Validation: criteria not met over a long run.</source>
+        <translation>Validering: kriterierna uppfylls inte över en lång körning.</translation>
+    </message>
+    <message>
+        <source>Generated layout meets the criteria.</source>
+        <translation>Den genererade layouten uppfyller kriterierna.</translation>
+    </message>
+    <message>
+        <source>No fuel rods are available for the selected version and fuel mode.</source>
+        <translation>Inga bränslestavar är tillgängliga för vald version och bränsleläge.</translation>
+    </message>
+    <message>
+        <source>No components available.</source>
+        <translation>Inga komponenter tillgängliga.</translation>
+    </message>
+    <message>
+        <source>Generation cancelled; returning best validated layout.</source>
+        <translation>Generering avbruten; bästa validerade layout returneras.</translation>
+    </message>
+    <message>
+        <source>Generator did not produce a layout.</source>
+        <translation>Generatorn producerade ingen layout.</translation>
+    </message>
+    <message>
+        <source>Not an old-style reactor code</source>
+        <translation>Inte en gammaldags reaktorkod</translation>
+    </message>
+    <message>
+        <source>Reactor code is truncated</source>
+        <translation>Reaktorkoden är trunkerad</translation>
+    </message>
+    <message>
+        <source>Invalid component id in reactor code</source>
+        <translation>Ogiltigt komponent-id i reaktorkoden</translation>
+    </message>
+    <message>
+        <source>Invalid number in reactor code</source>
+        <translation>Ogiltigt tal i reaktorkoden</translation>
+    </message>
+    <message>
+        <source>Unclosed parameter list</source>
+        <translation>Parameterlistan är inte stängd</translation>
+    </message>
+    <message>
+        <source>Unexpected trailing data in reactor code</source>
+        <translation>Oväntade efterföljande data i reaktorkoden</translation>
+    </message>
+    <message>
+        <source>Invalid Talonius planner code</source>
+        <translation>Ogiltig Talonius-planerarkod</translation>
+    </message>
+    <message>
+        <source>Invalid base64 in reactor code</source>
+        <translation>Ogiltig base64 i reaktorkoden</translation>
+    </message>
+    <message>
+        <source>Unsupported exp planner code revision</source>
+        <translation>Plannerarens Exp-kodrevision stöds inte</translation>
+    </message>
+    <message>
+        <source>Empty reactor code</source>
+        <translation>Tom reaktorkod</translation>
+    </message>
+    <message>
+        <source>Unrecognised reactor code format</source>
+        <translation>Okänt reaktorkodformat</translation>
+    </message>
+    <message>
+        <source>Unknown component id %1 at (%2,%3)</source>
+        <translation>Okänt komponent-id %1 vid (%2,%3)</translation>
+    </message>
+    <message>
+        <source>Unknown V3 component id %1 at (%2,%3)</source>
+        <translation>Okänt V3-komponent-id %1 vid (%2,%3)</translation>
+    </message>
+    <message>
+        <source>Unknown exp planner component id %1 at (%2,%3)</source>
+        <translation>Okänt Exp-planerar-komponent-id %1 vid (%2,%3)</translation>
+    </message>
+    <message>
+        <source>No layout fully satisfied the criteria. Closest attempt: %1</source>
+        <translation>Ingen layout uppfyllde kriterierna helt. Närmaste försök: %1</translation>
+    </message>
+    <message>
+        <source>erp format cannot represent: %1</source>
+        <translation>Formatet erp kan inte representera: %1</translation>
+    </message>
+    <message>
+        <source>Old hex format cannot represent: %1</source>
+        <translation>Det gamla hexformatet kan inte representera: %1</translation>
+    </message>
+    <message>
+        <source>V3 planner code cannot represent: %1</source>
+        <translation>V3-planerarkoden kan inte representera: %1</translation>
+    </message>
+</context>
+<context>
+    <name>CoverPage</name>
+    <message>
+        <source>IC2 Reactor Planner</source>
+        <translation>IC2-reaktorplanerare</translation>
+    </message>
+    <message>
+        <source>Hull %1 / %2</source>
+        <translation>Skrov %1 / %2</translation>
+    </message>
+    <message>
+        <source>Generating %1%</source>
+        <translation>Genererar %1 %</translation>
+    </message>
+    <message>
+        <source>%1 / %2 attempts</source>
+        <translation>%1 / %2 försök</translation>
+    </message>
+</context>
+<context>
+    <name>DetailsPage</name>
+    <message>
+        <source>Component details</source>
+        <translation>Komponentdetaljer</translation>
+    </message>
+    <message>
+        <source>Basic resources (components)</source>
+        <translation>Grundresurser (komponenter)</translation>
+    </message>
+    <message>
+        <source>No active components</source>
+        <translation>Inga aktiva komponenter</translation>
+    </message>
+    <message>
+        <source>Components</source>
+        <translation>Komponenter</translation>
+    </message>
+    <message>
+        <source>Heat: </source>
+        <translation>Värme: </translation>
+    </message>
+    <message>
+        <source>Durability: </source>
+        <translation>Hållbarhet: </translation>
+    </message>
+    <message>
+        <source>Stack: x</source>
+        <translation>Stapel: x</translation>
+    </message>
+    <message>
+        <source>Estimated lifetime: </source>
+        <translation>Uppskattad livslängd: </translation>
+    </message>
+    <message>
+        <source>Craft: </source>
+        <translation>Tillverkning: </translation>
+    </message>
+    <message>
+        <source>No reactor components</source>
+        <translation>Inga reaktorkomponenter</translation>
+    </message>
+</context>
+<context>
+    <name>FirstPage</name>
+    <message>
+        <source>Heat generated</source>
+        <translation>Genererad värme</translation>
+    </message>
+    <message>
+        <source>Hull equilibrium rate</source>
+        <translation>Skrovets jämviktshastighet</translation>
+    </message>
+    <message>
+        <source>Efficiency</source>
+        <translation>Effektivitet</translation>
+    </message>
+    <message>
+        <source>Fuel rods</source>
+        <translation>Bränslestavar</translation>
+    </message>
+    <message>
+        <source> items / </source>
+        <translation> föremål / </translation>
+    </message>
+    <message>
+        <source> elements</source>
+        <translation> element</translation>
+    </message>
+    <message>
+        <source>Fuel lifetime</source>
+        <translation>Bränslelivslängd</translation>
+    </message>
+    <message>
+        <source>Component lifetime</source>
+        <translation>Komponentlivslängd</translation>
+    </message>
+    <message>
+        <source>Output per fuel cycle</source>
+        <translation>Uteffekt per bränslecykel</translation>
+    </message>
+    <message>
+        <source>Explosion power</source>
+        <translation>Explosionskraft</translation>
+    </message>
+    <message>
+        <source>Hot coolant</source>
+        <translation>Varm kylvätska</translation>
+    </message>
+    <message>
+        <source>Steam</source>
+        <translation>Ånga</translation>
+    </message>
+    <message>
+        <source>Breeding cells</source>
+        <translation>Avelsceller</translation>
+    </message>
+    <message>
+        <source>Enrichment rate</source>
+        <translation>Berikningshastighet</translation>
+    </message>
+    <message>
+        <source>Breeding pulses</source>
+        <translation>Avelspulser</translation>
+    </message>
+    <message>
+        <source>Breeding cycles</source>
+        <translation>Avelscykler</translation>
+    </message>
+    <message>
+        <source>Lava cells (heating)</source>
+        <translation>Lavaceller (uppvärmning)</translation>
+    </message>
+    <message>
+        <source> cells in </source>
+        <translation> celler i </translation>
+    </message>
+    <message>
+        <source> stack(s)</source>
+        <translation> stapel(ar)</translation>
+    </message>
+    <message>
+        <source>Heating target</source>
+        <translation>Uppvärmningsmål</translation>
+    </message>
+    <message>
+        <source>Language</source>
+        <translation>Språk</translation>
+    </message>
+    <message>
+        <source>Generator</source>
+        <translation>Generator</translation>
+    </message>
+    <message>
+        <source>Import / export token</source>
+        <translation>Importera / exportera token</translation>
+    </message>
+    <message>
+        <source>Component details</source>
+        <translation>Komponentdetaljer</translation>
+    </message>
+    <message>
+        <source>Saved / recent schemas</source>
+        <translation>Sparade / senaste scheman</translation>
+    </message>
+    <message>
+        <source>Clear grid</source>
+        <translation>Rensa rutnät</translation>
+    </message>
+    <message>
+        <source>IC2 Reactor Planner</source>
+        <translation>IC2-reaktorplanerare</translation>
+    </message>
+    <message>
+        <source>Version</source>
+        <translation>Version</translation>
+    </message>
+    <message>
+        <source>Chambers: %1 (%2 x 6 grid)</source>
+        <translation>Kammare: %1 (%2 x 6 rutnät)</translation>
+    </message>
+    <message>
+        <source>Steam reactor mode</source>
+        <translation>Ångreaktorläge</translation>
+    </message>
+    <message>
+        <source>Steam conversion (BuildCraft)</source>
+        <translation>Ångomvandling (BuildCraft)</translation>
+    </message>
+    <message>
+        <source>Fluid reactor (hot coolant)</source>
+        <translation>Vätskereaktor (varm kylvätska)</translation>
+    </message>
+    <message>
+        <source>Brush: </source>
+        <translation>Pensel: </translation>
+    </message>
+    <message>
+        <source>Lava cells in stack: %1</source>
+        <translation>Lavaceller i stapel: %1</translation>
+    </message>
+    <message>
+        <source>Set the stack before painting. Tap an existing heating cell again to apply a new stack count.</source>
+        <translation>Ange stapeln innan du målar. Tryck på en befintlig värmecell igen för att tillämpa ett nytt stapelantal.</translation>
+    </message>
+    <message>
+        <source>Store schema</source>
+        <translation>Spara schema</translation>
+    </message>
+    <message>
+        <source>Tap a cell to paint, long-press to clear. Swipe the grid horizontally to see all chambers.</source>
+        <translation>Tryck på en cell för att måla, håll ned för att rensa. Svep rutnätet horisontellt för att se alla kammare.</translation>
+    </message>
+    <message>
+        <source>Tap a cell to paint with the selected brush. Long-press a cell to clear it.</source>
+        <translation>Tryck på en cell för att måla med vald pensel. Håll ned en cell för att rensa den.</translation>
+    </message>
+    <message>
+        <source>Hull heat: </source>
+        <translation>Skrovvärme: </translation>
+    </message>
+</context>
+<context>
+    <name>GeneratorPage</name>
+    <message>
+        <source>Uranium rods</source>
+        <translation>Uranstavar</translation>
+    </message>
+    <message>
+        <source>MOX rods</source>
+        <translation>MOX-stavar</translation>
+    </message>
+    <message>
+        <source>Any available fuel</source>
+        <translation>Allt tillgängligt bränsle</translation>
+    </message>
+    <message>
+        <source>Redstone enriched</source>
+        <translation>Redstoneberikad</translation>
+    </message>
+    <message>
+        <source>Blaze enriched</source>
+        <translation>Blazeberikad</translation>
+    </message>
+    <message>
+        <source>Ender Pearl enriched</source>
+        <translation>Enderpärlberikad</translation>
+    </message>
+    <message>
+        <source>Nether Star enriched</source>
+        <translation>Netherstjärnsberikad</translation>
+    </message>
+    <message>
+        <source>Charcoal enriched</source>
+        <translation>Träkolsberikad</translation>
+    </message>
+    <message>
+        <source>Max Eu/t</source>
+        <translation>Max Eu/t</translation>
+    </message>
+    <message>
+        <source>Max efficiency (Eu/t per rod)</source>
+        <translation>Max effektivitet (Eu/t per stav)</translation>
+    </message>
+    <message>
+        <source>Target Eu/t</source>
+        <translation>Mål-Eu/t</translation>
+    </message>
+    <message>
+        <source>Use the fewest fuel rods</source>
+        <translation>Använd minsta antalet bränslestavar</translation>
+    </message>
+    <message>
+        <source>Max enrichment (breeder)</source>
+        <translation>Max berikning (avel)</translation>
+    </message>
+    <message>
+        <source>Fast</source>
+        <translation>Snabb</translation>
+    </message>
+    <message>
+        <source>Medium</source>
+        <translation>Medel</translation>
+    </message>
+    <message>
+        <source>Thorough</source>
+        <translation>Grundlig</translation>
+    </message>
+    <message>
+        <source>Extreme</source>
+        <translation>Extrem</translation>
+    </message>
+    <message>
+        <source>Nuclear</source>
+        <translation>Nukleär</translation>
+    </message>
+    <message>
+        <source>%1 · %2 attempts</source>
+        <translation>%1 · %2 försök</translation>
+    </message>
+    <message>
+        <source>Generate reactor</source>
+        <translation>Generera reaktor</translation>
+    </message>
+    <message>
+        <source>Version</source>
+        <translation>Version</translation>
+    </message>
+    <message>
+        <source>Chambers: %1 (%2 x 6 grid)</source>
+        <translation>Kammare: %1 (%2 x 6 rutnät)</translation>
+    </message>
+    <message>
+        <source>Fuel</source>
+        <translation>Bränsle</translation>
+    </message>
+    <message>
+        <source>Objective</source>
+        <translation>Mål</translation>
+    </message>
+    <message>
+        <source>Maximises enrichment progress per reactor tick using depleted isotope/fuel cells, lithium cells and Classic depleted enriched rods. Ignores Eu/t, requires every fuel rod to touch a breeding cell, and recycles breeding cells to measure continuous throughput.</source>
+        <translation>Maximerar berikningsframsteg per reaktortick med utarmade isotop-/bränsleceller, litiumceller och utarmade berikade Classic-stavar. Ignorerar Eu/t, kräver att varje bränslestav berör en avelscell och återvinner avelsceller för att mäta kontinuerlig genomströmning.</translation>
+    </message>
+    <message>
+        <source> Targets the safe hull temperature range (up to 70%) using stacked heating cells and reactor plating for more heat capacity.</source>
+        <translation> Siktar på säkert skrovtemperaturområde (upp till 70%) med staplade värmeceller och reaktorplattor för mer värmekapacitet.</translation>
+    </message>
+    <message>
+        <source> This Experimental version has no Heating Cell, so hull temperature is not targeted.</source>
+        <translation> Denna Experimental-version har ingen värmecell, så skrovtemperaturen målstyrs inte.</translation>
+    </message>
+    <message>
+        <source>Target Eu/t (mB/t in fluid mode)</source>
+        <translation>Mål-Eu/t (mB/t i vätskeläge)</translation>
+    </message>
+    <message>
+        <source>Minimum Eu/t (mB/t in fluid mode; 0 = none)</source>
+        <translation>Min-Eu/t (mB/t i vätskeläge; 0 = inget)</translation>
+    </message>
+    <message>
+        <source>Max fuel rod items (0 = unlimited)</source>
+        <translation>Max bränslestavföremål (0 = obegränsat)</translation>
+    </message>
+    <message>
+        <source>Max hull heat</source>
+        <translation>Max skrovvärme</translation>
+    </message>
+    <message>
+        <source>Require stable thermal equilibrium</source>
+        <translation>Kräv stabil termisk jämvikt</translation>
+    </message>
+    <message>
+        <source>Components must survive a full fuel cycle</source>
+        <translation>Komponenter måste överleva en full bränslecykel</translation>
+    </message>
+    <message>
+        <source>Allow neutron reflectors</source>
+        <translation>Tillåt neutronreflektorer</translation>
+    </message>
+    <message>
+        <source>Allow vents, exchangers and coolant cells</source>
+        <translation>Tillåt ventiler, värmeväxlare och kylceller</translation>
+    </message>
+    <message>
+        <source>Allow electric heat vents</source>
+        <translation>Tillåt elektriska värmeventiler</translation>
+    </message>
+    <message>
+        <source>Allow heating cells</source>
+        <translation>Tillåt värmeceller</translation>
+    </message>
+    <message>
+        <source>Allow breeding cells (depleted isotope / lithium / depleted enriched rods)</source>
+        <translation>Tillåt avelsceller (utarmad isotop / litium / utarmade berikade stavar)</translation>
+    </message>
+    <message>
+        <source>Allow condensators</source>
+        <translation>Tillåt kondensatorer</translation>
+    </message>
+    <message>
+        <source>Allow reactor plating</source>
+        <translation>Tillåt reaktorplattor</translation>
+    </message>
+    <message>
+        <source>Steam reactor mode</source>
+        <translation>Ångreaktorläge</translation>
+    </message>
+    <message>
+        <source>Steam conversion (BuildCraft)</source>
+        <translation>Ångomvandling (BuildCraft)</translation>
+    </message>
+    <message>
+        <source>Fluid reactor (hot coolant)</source>
+        <translation>Vätskereaktor (varm kylvätska)</translation>
+    </message>
+    <message>
+        <source>Search effort</source>
+        <translation>Sökintensitet</translation>
+    </message>
+    <message>
+        <source>Search budget: %1 attempts across %2 restarts</source>
+        <translation>Sökbudget: %1 försök över %2 omstarter</translation>
+    </message>
+    <message>
+        <source>Extreme runs 10x and Nuclear 100x the Thorough search. They take a long time; Cancel stops the search and keeps the best layout found so far.</source>
+        <translation>Extrem kör 10x och Nukleär 100x Grundlig-sökningen. De tar lång tid; Avbryt stoppar sökningen och behåller bästa layouten hittills.</translation>
+    </message>
+    <message>
+        <source>Generating... </source>
+        <translation>Genererar... </translation>
+    </message>
+    <message>
+        <source>Generate layout</source>
+        <translation>Generera layout</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Avbryt</translation>
+    </message>
+    <message>
+        <source>%1% · %2 / %3 attempts</source>
+        <translation>%1 % · %2 / %3 försök</translation>
+    </message>
+</context>
+<context>
+    <name>LanguagePickerPage</name>
+    <message>
+        <source>Language</source>
+        <translation>Språk</translation>
+    </message>
+</context>
+<context>
+    <name>Materials</name>
+    <message>
+        <source>Copper</source>
+        <translation>Koppar</translation>
+    </message>
+    <message>
+        <source>Tin</source>
+        <translation>Tenn</translation>
+    </message>
+    <message>
+        <source>Uranium</source>
+        <translation>Uran</translation>
+    </message>
+    <message>
+        <source>Iron</source>
+        <translation>Järn</translation>
+    </message>
+    <message>
+        <source>Diamond</source>
+        <translation>Diamant</translation>
+    </message>
+    <message>
+        <source>Gold</source>
+        <translation>Guld</translation>
+    </message>
+    <message>
+        <source>Lava</source>
+        <translation>Lava</translation>
+    </message>
+    <message>
+        <source>Redstone</source>
+        <translation>Redstone</translation>
+    </message>
+    <message>
+        <source>Lapis Lazuli</source>
+        <translation>Lapis lazuli</translation>
+    </message>
+    <message>
+        <source>Coal</source>
+        <translation>Kol</translation>
+    </message>
+    <message>
+        <source>Rubber</source>
+        <translation>Gummi</translation>
+    </message>
+    <message>
+        <source>Glass</source>
+        <translation>Glas</translation>
+    </message>
+    <message>
+        <source>Lead</source>
+        <translation>Bly</translation>
+    </message>
+    <message>
+        <source>Bronze</source>
+        <translation>Brons</translation>
+    </message>
+    <message>
+        <source>Iridium</source>
+        <translation>Iridium</translation>
+    </message>
+    <message>
+        <source>Glowstone Dust</source>
+        <translation>Glowstone-damm</translation>
+    </message>
+    <message>
+        <source>Distilled Water</source>
+        <translation>Destillerat vatten</translation>
+    </message>
+    <message>
+        <source>Empty Cell</source>
+        <translation>Tom cell</translation>
+    </message>
+    <message>
+        <source>MOX Fuel</source>
+        <translation>MOX-bränsle</translation>
+    </message>
+    <message>
+        <source>Thorium</source>
+        <translation>Torium</translation>
+    </message>
+    <message>
+        <source>Plutonium</source>
+        <translation>Plutonium</translation>
+    </message>
+    <message>
+        <source>Enriched Naquadah</source>
+        <translation>Berikat naquadah</translation>
+    </message>
+    <message>
+        <source>Naquadria</source>
+        <translation>Naquadria</translation>
+    </message>
+    <message>
+        <source>Coaxium</source>
+        <translation>Coaxium</translation>
+    </message>
+    <message>
+        <source>Caesium</source>
+        <translation>Cesium</translation>
+    </message>
+    <message>
+        <source>Tiberium</source>
+        <translation>Tiberium</translation>
+    </message>
+    <message>
+        <source>Helium</source>
+        <translation>Helium</translation>
+    </message>
+    <message>
+        <source>Sodium</source>
+        <translation>Natrium</translation>
+    </message>
+    <message>
+        <source>Potassium</source>
+        <translation>Kalium</translation>
+    </message>
+    <message>
+        <source>Lithium</source>
+        <translation>Litium</translation>
+    </message>
+    <message>
+        <source>Blaze Powder</source>
+        <translation>Blaze-pulver</translation>
+    </message>
+    <message>
+        <source>Ender Pearl</source>
+        <translation>Enderpärla</translation>
+    </message>
+    <message>
+        <source>Nether Star</source>
+        <translation>Netherstjärna</translation>
+    </message>
+    <message>
+        <source>Charcoal</source>
+        <translation>Träkol</translation>
+    </message>
+    <message>
+        <source>Graphite</source>
+        <translation>Grafit</translation>
+    </message>
+    <message>
+        <source>Aluminium</source>
+        <translation>Aluminium</translation>
+    </message>
+    <message>
+        <source>Beryllium</source>
+        <translation>Beryllium</translation>
+    </message>
+</context>
+<context>
+    <name>ReactorBridge</name>
+    <message>
+        <source>%1 rod · durability %2s · %3 output/pulse · heat ×%4</source>
+        <translation>%1 stav · hållbarhet %2 s · %3 uteffekt/puls · värme ×%4</translation>
+    </message>
+    <message>
+        <source>%1 rods · durability %2s · %3 output/pulse · heat ×%4</source>
+        <translation>%1 stavar · hållbarhet %2 s · %3 uteffekt/puls · värme ×%4</translation>
+    </message>
+    <message>
+        <source> · MOX (scales with hull heat)</source>
+        <translation> · MOX (skalar med skrovvärme)</translation>
+    </message>
+    <message>
+        <source> · row/column ray pulse</source>
+        <translation> · rad-/kolonnstrålpuls</translation>
+    </message>
+    <message>
+        <source> · 8-neighbour</source>
+        <translation> · 8 grannar</translation>
+    </message>
+    <message>
+        <source> · %1 pulses/tick</source>
+        <translation> · %1 pulser/tick</translation>
+    </message>
+    <message>
+        <source> · %1 heat pulses per connection</source>
+        <translation> · %1 värmepulser per anslutning</translation>
+    </message>
+    <message>
+        <source>bounces source pulse</source>
+        <translation>studsar källpulsen</translation>
+    </message>
+    <message>
+        <source>flat +1 output</source>
+        <translation>fast +1 uteffekt</translation>
+    </message>
+    <message>
+        <source>Reflects pulses (%1) · infinite durability</source>
+        <translation>Reflekterar pulser (%1) · oändlig hållbarhet</translation>
+    </message>
+    <message>
+        <source>Reflects pulses (%1) · durability %2 · stops when exhausted</source>
+        <translation>Reflekterar pulser (%1) · hållbarhet %2 · stannar när uttömd</translation>
+    </message>
+    <message>
+        <source>Reflects pulses (%1) · durability %2</source>
+        <translation>Reflekterar pulser (%1) · hållbarhet %2</translation>
+    </message>
+    <message>
+        <source>Stores %1 heat</source>
+        <translation>Lagrar %1 värme</translation>
+    </message>
+    <message>
+        <source>Electric vent</source>
+        <translation>Elektrisk ventil</translation>
+    </message>
+    <message>
+        <source>Steam vent</source>
+        <translation>Ångventil</translation>
+    </message>
+    <message>
+        <source>Heat vent</source>
+        <translation>Värmeventil</translation>
+    </message>
+    <message>
+        <source>%1 · buffer %2 · self %3 · hull draw %4</source>
+        <translation>%1 · buffert %2 · egen %3 · skrovdrag %4</translation>
+    </message>
+    <message>
+        <source>Cools all 4 neighbours by %1 heat/RT</source>
+        <translation>Kyler alla 4 grannar med %1 värme/RT</translation>
+    </message>
+    <message>
+        <source>Transfers up to 72 heat/RT per side (pull down/-x, push up/+x by default)</source>
+        <translation>Överför upp till 72 värme/RT per sida (drar ned/-x, trycker upp/+x som standard)</translation>
+    </message>
+    <message>
+        <source>Heat exchanger · buffer %1 · side %2 · hull %3</source>
+        <translation>Värmeväxlare · buffert %1 · sida %2 · skrov %3</translation>
+    </message>
+    <message>
+        <source>+%1 max hull heat · HEM ×%2 · explosion ×%3</source>
+        <translation>+%1 max skrovvärme · HEM ×%2 · explosion ×%3</translation>
+    </message>
+    <message>
+        <source>Absorbs %1 heat (cannot give it back)</source>
+        <translation>Absorberar %1 värme (kan inte lämna tillbaka det)</translation>
+    </message>
+    <message>
+        <source>Absorbs %1 heat and can release it again</source>
+        <translation>Absorberar %1 värme och kan släppa ut det igen</translation>
+    </message>
+    <message>
+        <source>Breeds back to re-enriched rod while pulsed · durability %1 · 1 + hull/%2 per pulse</source>
+        <translation>Avlar tillbaka till återberikad stav vid pulser · hållbarhet %1 · 1 + skrov/%2 per puls</translation>
+    </message>
+    <message>
+        <source>Breeds while pulsed · durability %1 · 1 + hull/%2 per pulse</source>
+        <translation>Avlar vid pulser · hållbarhet %1 · 1 + skrov/%2 per puls</translation>
+    </message>
+    <message>
+        <source>Breeds Tritium while pulsed · durability 10000 · 1 + hull/3000 per pulse</source>
+        <translation>Producerar tritium vid pulser · hållbarhet 10000 · 1 + skrov/3000 per puls</translation>
+    </message>
+    <message>
+        <source>Stackable up to 64 · heats adjacent storages while hull &lt; 1000 × stack (use a heat exchanger to heat the hull)</source>
+        <translation>Staplas upp till 64 · värmer angränsande lager medan skrov &lt; 1000 × stapel (använd en värmeväxlare för att värma skrovet)</translation>
+    </message>
+    <message>
+        <source>Stackable up to 64 · adds stackSize heat/RT to the hull while hull &lt; 1000 × stack</source>
+        <translation>Staplas upp till 64 · lägger till stackSize värme/RT till skrovet medan skrov &lt; 1000 × stapel</translation>
+    </message>
+    <message>
+        <source>0s</source>
+        <translation>0 s</translation>
+    </message>
+    <message>
+        <source>%1d %2h %3m</source>
+        <translation>%1 d %2 h %3 min</translation>
+    </message>
+    <message>
+        <source>%1h %2m %3s</source>
+        <translation>%1 h %2 min %3 s</translation>
+    </message>
+    <message>
+        <source>%1m %2s</source>
+        <translation>%1 min %2 s</translation>
+    </message>
+    <message>
+        <source>%1s</source>
+        <translation>%1 s</translation>
+    </message>
+    <message>
+        <source>%1 mB/t hot coolant</source>
+        <translation>%1 mB/t varm kylvätska</translation>
+    </message>
+    <message>
+        <source>%1 mB/t steam</source>
+        <translation>%1 mB/t ånga</translation>
+    </message>
+    <message>
+        <source>%1 per rod</source>
+        <translation>%1 per stav</translation>
+    </message>
+    <message>
+        <source>%1 hull heat (%2% of %3)</source>
+        <translation>%1 skrovvärme (%2 % av %3)</translation>
+    </message>
+    <message>
+        <source>%1 hull target via heat exchangers (%2% of %3)</source>
+        <translation>Skrovmål %1 via värmeväxlare (%2 % av %3)</translation>
+    </message>
+    <message>
+        <source>%1 heat into adjacent storages</source>
+        <translation>%1 värme till angränsande lager</translation>
+    </message>
+    <message>
+        <source>MELTDOWN at tick %1</source>
+        <translation>SMÄLTNING vid tick %1</translation>
+    </message>
+    <message>
+        <source>Hull heating (%1 heat/RT)</source>
+        <translation>Skrovuppvärmning (%1 värme/RT)</translation>
+    </message>
+    <message>
+        <source>Component destroyed: %1</source>
+        <translation>Komponent förstörd: %1</translation>
+    </message>
+    <message>
+        <source>Component heat is still rising</source>
+        <translation>Komponentvärmen stiger fortfarande</translation>
+    </message>
+    <message>
+        <source>Stable equilibrium</source>
+        <translation>Stabil jämvikt</translation>
+    </message>
+    <message>
+        <source>Eraser</source>
+        <translation>Suddgummi</translation>
+    </message>
+    <message>
+        <source>Grid cleared.</source>
+        <translation>Rutnätet rensat.</translation>
+    </message>
+    <message>
+        <source>Invalid reactor code</source>
+        <translation>Ogiltig reaktorkod</translation>
+    </message>
+    <message>
+        <source>Loaded %1 token</source>
+        <translation>Token %1 laddad</translation>
+    </message>
+    <message>
+        <source> (with warnings: %1)</source>
+        <translation> (med varningar: %1)</translation>
+    </message>
+    <message>
+        <source>Unknown token format</source>
+        <translation>Okänt tokenformat</translation>
+    </message>
+    <message>
+        <source>Generation is already running.</source>
+        <translation>Generering pågår redan.</translation>
+    </message>
+    <message>
+        <source>Generating...</source>
+        <translation>Genererar...</translation>
+    </message>
+    <message>
+        <source>Cancelling...</source>
+        <translation>Avbryter...</translation>
+    </message>
+    <message>
+        <source>Max Eu/t</source>
+        <translation>Max Eu/t</translation>
+    </message>
+    <message>
+        <source>Efficiency</source>
+        <translation>Effektivitet</translation>
+    </message>
+    <message>
+        <source>Target Eu/t</source>
+        <translation>Mål-Eu/t</translation>
+    </message>
+    <message>
+        <source>Min fuel</source>
+        <translation>Min bränsle</translation>
+    </message>
+    <message>
+        <source>Enrichment</source>
+        <translation>Berikning</translation>
+    </message>
+    <message>
+        <source>Generated · %1 · %2</source>
+        <translation>Genererad · %1 · %2</translation>
+    </message>
+    <message>
+        <source> (%1 attempts)</source>
+        <translation> (%1 försök)</translation>
+    </message>
+    <message>
+        <source>System default</source>
+        <translation>Systemstandard</translation>
+    </message>
+    <message>
+        <source>Select a brush above the grid, or use the generator.</source>
+        <translation>Välj en pensel ovanför rutnätet eller använd generatorn.</translation>
+    </message>
+    <message>
+        <source>Stored</source>
+        <translation>Sparad</translation>
+    </message>
+    <message>
+        <source>Generated</source>
+        <translation>Genererad</translation>
+    </message>
+    <message>
+        <source>%1 · hull %2% · %3 fuel rods</source>
+        <translation>%1 · skrov %2 % · %3 bränslestavar</translation>
+    </message>
+    <message>
+        <source> · breeding %1 cells (%2/RT)</source>
+        <translation> · avel %1 celler (%2/RT)</translation>
+    </message>
+    <message>
+        <source>Nothing to store: the reactor grid is empty.</source>
+        <translation>Inget att spara: reaktorrutnätet är tomt.</translation>
+    </message>
+    <message>
+        <source>Stored · %1</source>
+        <translation>Sparad · %1</translation>
+    </message>
+    <message>
+        <source>Schema stored. Open Saved / recent schemas from the menu to load it.</source>
+        <translation>Schema sparat. Öppna Sparade / senaste scheman i menyn för att ladda det.</translation>
+    </message>
+    <message>
+        <source>Could not save schema: check app storage access.</source>
+        <translation>Kunde inte spara schema: kontrollera appens lagringsåtkomst.</translation>
+    </message>
+    <message>
+        <source>Schema not found.</source>
+        <translation>Schema hittades inte.</translation>
+    </message>
+    <message>
+        <source>Loaded schema: %1</source>
+        <translation>Schema laddat: %1</translation>
+    </message>
+</context>
+<context>
+    <name>SchemasPage</name>
+    <message>
+        <source>Saved / recent schemas</source>
+        <translation>Sparade / senaste scheman</translation>
+    </message>
+    <message>
+        <source> chambers</source>
+        <translation> kammare</translation>
+    </message>
+    <message>
+        <source>No stored or generated schemas yet</source>
+        <translation>Inga sparade eller genererade scheman ännu</translation>
+    </message>
+</context>
+<context>
+    <name>TokenPage</name>
+    <message>
+        <source>Reactor tokens</source>
+        <translation>Reaktortoken</translation>
+    </message>
+    <message>
+        <source>Paste an IC2 desktop planner token: erp=... (new Exp planner), old hex code, Talonius V3 base36 code, or a full planner URL.</source>
+        <translation>Klistra in en IC2-skrivbordsplanerartoken: erp=... (ny Exp-planerare), gammal hex-kod, Talonius V3 base36-kod eller en full planerar-URL.</translation>
+    </message>
+    <message>
+        <source>Token input</source>
+        <translation>Tokeninmatning</translation>
+    </message>
+    <message>
+        <source>Import token</source>
+        <translation>Importera token</translation>
+    </message>
+    <message>
+        <source>Import failed: </source>
+        <translation>Import misslyckades: </translation>
+    </message>
+    <message>
+        <source>Export current layout</source>
+        <translation>Exportera aktuell layout</translation>
+    </message>
+    <message>
+        <source>New Exp planner (erp=...)</source>
+        <translation>Ny Exp-planerare (erp=...)</translation>
+    </message>
+    <message>
+        <source>Exported as erp= token and copied to clipboard.</source>
+        <translation>Exporterad som erp=-token och kopierad till urklipp.</translation>
+    </message>
+    <message>
+        <source>Export failed: </source>
+        <translation>Export misslyckades: </translation>
+    </message>
+    <message>
+        <source>Old hex planner code</source>
+        <translation>Gammal hex-planerarkod</translation>
+    </message>
+    <message>
+        <source>Exported as old hex code and copied to clipboard.</source>
+        <translation>Exporterad som gammal hex-kod och kopierad till urklipp.</translation>
+    </message>
+    <message>
+        <source>Talonius V3 planner code</source>
+        <translation>Talonius V3-planerarkod</translation>
+    </message>
+    <message>
+        <source>Exported as V3 base36 code and copied to clipboard.</source>
+        <translation>Exporterad som V3 base36-kod och kopierad till urklipp.</translation>
+    </message>
+    <message>
+        <source>Exported code</source>
+        <translation>Exporterad kod</translation>
+    </message>
+    <message>
+        <source>Copy exported code to clipboard</source>
+        <translation>Kopiera exporterad kod till urklipp</translation>
+    </message>
+    <message>
+        <source>Exported code copied to clipboard.</source>
+        <translation>Exporterad kod kopierad till urklipp.</translation>
+    </message>
+    <message>
+        <source>Note: planner token formats cannot represent some Classic-only components (enriched fuels, electric vents, balancers).</source>
+        <translation>Obs: planerartokenformat kan inte representera vissa Classic-exklusiva komponenter (berikade bränslen, elektriska ventiler, balanserare).</translation>
+    </message>
+</context>
+<context>
+    <name>VersionPickerPage</name>
+    <message>
+        <source>IC2 version</source>
+        <translation>IC2-version</translation>
+    </message>
+</context>
+<context>
+    <name>Versions</name>
+    <message>
+        <source>IC2 Legacy 1.4.7–1.5.2</source>
+        <translation>IC2 Legacy 1.4.7–1.5.2</translation>
+    </message>
+    <message>
+        <source>IC2 Exp 1.6.4</source>
+        <translation>IC2 Exp 1.6.4</translation>
+    </message>
+    <message>
+        <source>IC2 Exp 1.7.10</source>
+        <translation>IC2 Exp 1.7.10</translation>
+    </message>
+    <message>
+        <source>IC2 Exp 1.10.2</source>
+        <translation>IC2 Exp 1.10.2</translation>
+    </message>
+    <message>
+        <source>IC2 Exp 1.12.2</source>
+        <translation>IC2 Exp 1.12.2</translation>
+    </message>
+    <message>
+        <source>IC2 Classic 1.6.4</source>
+        <translation>IC2 Classic 1.6.4</translation>
+    </message>
+    <message>
+        <source>IC2 Classic 1.7.10</source>
+        <translation>IC2 Classic 1.7.10</translation>
+    </message>
+    <message>
+        <source>IC2 Classic 1.10.2–1.12.2</source>
+        <translation>IC2 Classic 1.10.2–1.12.2</translation>
+    </message>
+    <message>
+        <source>IC2 Classic 1.19.2</source>
+        <translation>IC2 Classic 1.19.2</translation>
+    </message>
+    <message>
+        <source>Legacy</source>
+        <translation>Legacy</translation>
+    </message>
+    <message>
+        <source>Experimental</source>
+        <translation>Experimental</translation>
+    </message>
+    <message>
+        <source>Classic</source>
+        <translation>Classic</translation>
+    </message>
+    <message>
+        <source>Classic 1.19.2</source>
+        <translation>Classic 1.19.2</translation>
+    </message>
+</context>
+</TS>

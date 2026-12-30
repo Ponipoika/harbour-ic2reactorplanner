@@ -2,7 +2,7 @@ Name:       harbour-ic2reactorplanner
 
 Summary:    IC2 Reactor Planner
 Version:    0.1
-Release:    2
+Release:    3
 License:    MIT
 URL:        https://example.org/
 Source0:    %{name}-%{version}.tar.bz2

@@ -9,7 +9,7 @@ CoverBackground {
 
         Label {
             anchors.horizontalCenter: parent.horizontalCenter
-            text: "IC2 Reactor Planner"
+            text: qsTr("IC2 Reactor Planner")
             font.pixelSize: Theme.fontSizeSmall
             color: Theme.secondaryColor
         }
@@ -22,7 +22,7 @@ CoverBackground {
         }
         Label {
             anchors.horizontalCenter: parent.horizontalCenter
-            text: "Hull " + reactorBridge.stats.hullHeatEndInt + " / " + reactorBridge.stats.hullCapacityInt
+            text: qsTr("Hull %1 / %2").arg(reactorBridge.stats.hullHeatEndInt).arg(reactorBridge.stats.hullCapacityInt)
             font.pixelSize: Theme.fontSizeSmall
             color: Theme.primaryColor
         }
@@ -37,14 +37,14 @@ CoverBackground {
         Label {
             visible: reactorBridge.generating
             anchors.horizontalCenter: parent.horizontalCenter
-            text: "Generating " + reactorBridge.generationProgress + "%"
+            text: qsTr("Generating %1%").arg(reactorBridge.generationProgress)
             font.pixelSize: Theme.fontSizeSmall
             color: Theme.highlightColor
         }
         Label {
             visible: reactorBridge.generating
             anchors.horizontalCenter: parent.horizontalCenter
-            text: reactorBridge.generationAttempts + " / " + reactorBridge.generationTotalAttempts + " attempts"
+            text: qsTr("%1 / %2 attempts").arg(reactorBridge.generationAttempts).arg(reactorBridge.generationTotalAttempts)
             font.pixelSize: Theme.fontSizeExtraSmall
             color: Theme.secondaryColor
         }

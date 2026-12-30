@@ -50,6 +50,8 @@ class ReactorBridge : public QObject {
     Q_PROPERTY(QString generationStatus READ generationStatus NOTIFY generationStatusChanged)
     Q_PROPERTY(QVariantMap generatorSettings READ generatorSettings WRITE setGeneratorSettings NOTIFY generatorSettingsChanged)
     Q_PROPERTY(QVariantList schemas READ schemas NOTIFY schemasChanged)
+    Q_PROPERTY(QString language READ language WRITE setLanguage NOTIFY languageChanged)
+    Q_PROPERTY(QVariantList languageOptions READ languageOptions NOTIFY languageChanged)
 
 public:
     explicit ReactorBridge(QObject *parent = nullptr);
@@ -84,6 +86,11 @@ public:
     QVariantMap generatorSettings() const { return m_generatorSettings; }
     void setGeneratorSettings(const QVariantMap &settings);
     QVariantList schemas() const { return m_schemas; }
+    QString language() const { return m_language; }
+    void setLanguage(const QString &code);
+    QString effectiveLanguage() const;
+    QVariantList languageOptions() const;
+    Q_INVOKABLE void retranslate();
 
     Q_INVOKABLE void paintCell(int x, int y);
     Q_INVOKABLE void setCell(int x, int y, int compId);
@@ -120,6 +127,7 @@ signals:
     void generationStatusChanged();
     void generatorSettingsChanged();
     void schemasChanged();
+    void languageChanged();
     void generationFinished(bool feasible, const QString &message);
 
 private slots:
@@ -136,6 +144,9 @@ private:
     QString formatTicks(double ticks) const;
     QString statsTextFor(const ic2::ComponentSpec &spec) const;
     QString schemaFilePath() const;
+    QString configFilePath() const;
+    void loadLanguagePreference();
+    bool saveLanguagePreference();
     void loadSchemas();
     bool saveSchemas();
     void rebuildSchemasModel();
@@ -171,6 +182,8 @@ private:
     QVariantList m_storedRaw;
     QVariantList m_schemas;
     int m_schemaSeq;
+    QString m_language;
+    bool m_lastMessageIsDefault;
 };
 
 #endif

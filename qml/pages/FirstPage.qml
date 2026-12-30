@@ -34,6 +34,10 @@ Page {
 
         PullDownMenu {
             MenuItem {
+                text: qsTr("Language")
+                onClicked: pageStack.animatorPush(Qt.resolvedUrl("LanguagePickerPage.qml"))
+            }
+            MenuItem {
                 text: qsTr("Generator")
                 onClicked: pageStack.animatorPush(Qt.resolvedUrl("GeneratorPage.qml"))
             }

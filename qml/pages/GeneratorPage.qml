@@ -26,37 +26,37 @@ Page {
 
     function fuelLabel(key) {
         switch (key) {
-        case "uranium": return "Uranium rods"
-        case "mox": return "MOX rods"
-        case "any": return "Any available fuel"
-        case "redstone": return "Redstone enriched"
-        case "blaze": return "Blaze enriched"
-        case "ender": return "Ender Pearl enriched"
-        case "netherstar": return "Nether Star enriched"
-        case "charcoal": return "Charcoal enriched"
+        case "uranium": return qsTr("Uranium rods")
+        case "mox": return qsTr("MOX rods")
+        case "any": return qsTr("Any available fuel")
+        case "redstone": return qsTr("Redstone enriched")
+        case "blaze": return qsTr("Blaze enriched")
+        case "ender": return qsTr("Ender Pearl enriched")
+        case "netherstar": return qsTr("Nether Star enriched")
+        case "charcoal": return qsTr("Charcoal enriched")
         default: return key
         }
     }
 
     function objectiveLabel(key) {
         switch (key) {
-        case "max_eu": return "Max Eu/t"
-        case "efficiency": return "Max efficiency (Eu/t per rod)"
-        case "target_eu": return "Target Eu/t"
-        case "min_fuel": return "Use the fewest fuel rods"
-        case "enrichment": return "Max enrichment (breeder)"
+        case "max_eu": return qsTr("Max Eu/t")
+        case "efficiency": return qsTr("Max efficiency (Eu/t per rod)")
+        case "target_eu": return qsTr("Target Eu/t")
+        case "min_fuel": return qsTr("Use the fewest fuel rods")
+        case "enrichment": return qsTr("Max enrichment (breeder)")
         default: return key
         }
     }
 
     function effortLabel(key) {
         switch (key) {
-        case 0: return "Fast"
-        case 1: return "Medium"
-        case 2: return "Thorough"
-        case 3: return "Extreme"
-        case 4: return "Nuclear"
-        default: return "Medium"
+        case 0: return qsTr("Fast")
+        case 1: return qsTr("Medium")
+        case 2: return qsTr("Thorough")
+        case 3: return qsTr("Extreme")
+        case 4: return qsTr("Nuclear")
+        default: return qsTr("Medium")
         }
     }
 
@@ -71,7 +71,7 @@ Page {
     }
 
     function effortOptionText(key) {
-        return effortLabel(key) + " · " + formatAttempts(reactorBridge.attemptsForEffort(key)) + " attempts"
+        return qsTr("%1 · %2 attempts").arg(effortLabel(key)).arg(formatAttempts(reactorBridge.attemptsForEffort(key)))
     }
 
     function fuelIndex(key) {
