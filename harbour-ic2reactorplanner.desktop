@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=harbour-ic2reactorplanner
+Exec=harbour-ic2reactorplanner
+Name=IC2 Reactor Planner
+
+[X-Sailjail]
+OrganizationName=fi.ponipoika
+ApplicationName=harbour-ic2reactorplanner
+Permissions=
